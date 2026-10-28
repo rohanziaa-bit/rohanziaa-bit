@@ -6,7 +6,7 @@
 
 ## 🚀 About Me
 
-Trainee Cloud Data Engineer at **SMIT**, focused on building practical **data engineering pipelines, data workflows, and cloud-based data solutions**.
+Cloud Data Engineer at **STL**, focused on building practical **data engineering pipelines, data workflows, and cloud-based data solutions**.
 
 I work with Python, SQL, ETL, data warehousing, workflow orchestration, cloud platforms, containerization, and infrastructure automation to understand how modern data systems are built from **data ingestion to processing, storage, orchestration, and deployment**.
 
