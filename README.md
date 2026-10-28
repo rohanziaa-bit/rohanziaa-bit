@@ -1,6 +1,6 @@
 # 👋 Hello, I'm Syed Areeb Ali Shah
 
-☁️ **Trainee Cloud Data Engineer @ SMIT | Data Engineering | Python | SQL | ETL | Cloud**
+☁️ **Cloud Data Engineer @ STL | Data Engineering | Python | SQL | ETL | Cloud**
 
 ---
 
