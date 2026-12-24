@@ -1,4 +1,4 @@
-# 👋 Hello, I'm Syed Areeb Ali Shah
+# 👋 Hello, I'm Mohammad Areeb
 
 ☁️ **Cloud Data Engineer @ STL | Data Engineering | Python | SQL | ETL | Cloud**
 
